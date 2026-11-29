@@ -71,11 +71,11 @@
   const PRESETS = {
     1: {
       name: "easy",
-      minFilledCells: 44,
-      maxFilledCells: 50,
-      techniquesUsed: ["fullHouse", "nakedSingles"],
+      minFilledCells: 40,
+      maxFilledCells: 48,
+      techniquesUsed: ["fullHouse", "nakedSingles", "hiddenSingles"],
       requiredFamilies: [],
-      requiredTechniques: [],
+      requiredTechniques: ["hiddenSingles"],
     },
     2: {
       name: "normal",
