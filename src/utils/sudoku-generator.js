@@ -75,7 +75,7 @@
       maxFilledCells: 48,
       techniquesUsed: ["fullHouse", "nakedSingles", "hiddenSingles"],
       requiredFamilies: [],
-      requiredTechniques: ["hiddenSingles"],
+      requiredTechniques: ["hiddenSingle"],
     },
     2: {
       name: "normal",
